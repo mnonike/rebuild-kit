@@ -37,8 +37,8 @@ def main() -> None:
     missing = [marker.decode("ascii") for marker in REQUIRED_DEX_MARKERS if not any(marker in dex for dex in dex_blobs)]
     if missing:
         fail("Compiled DEX does not contain the expected permission bridge markers: " + ", ".join(missing))
-    if b"com.moduli.runtime.MainActivity" not in manifest:
-        fail("Shell manifest does not declare com.moduli.runtime.MainActivity.")
+    if not any(b"Lcom/moduli/runtime/MainActivity;" in dex for dex in dex_blobs):
+        fail("Compiled DEX does not contain com.moduli.runtime.MainActivity.")
     html = args.html.read_text(encoding="utf-8")
     pattern = re.compile(r"(<script\b(?=[^>]*\bid=['\"]moduli-android-shell['\"])[^>]*>)(.*?)(</script\s*>)", re.I | re.S)
     matches = list(pattern.finditer(html))
