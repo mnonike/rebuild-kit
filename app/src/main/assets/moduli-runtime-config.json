@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "mode": "bundled",
+  "app": {
+    "name": "MODULI Native Shell",
+    "packageId": "com.moduli.runtime.shell",
+    "versionName": "1.0.0",
+    "versionCode": 1
+  },
+  "permissions": [
+    "INTERNET"
+  ],
+  "features": {
+    "camera": false,
+    "microphone": false,
+    "location": false,
+    "preciseLocation": false,
+    "contactsPicker": false,
+    "permissionStatus": false,
+    "notifications": false,
+    "filePicker": false,
+    "share": false,
+    "clipboard": false,
+    "biometric": false,
+    "permissionLifecycle": false,
+    "haptics": false,
+    "mediaLibrary": false
+  },
+  "branding": {
+    "accent": "#8d70c9",
+    "splashBackground": "#faf9f6",
+    "icon": "",
+    "splashLogo": ""
+  }
+}

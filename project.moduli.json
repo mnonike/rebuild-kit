@@ -1,0 +1,1994 @@
+{
+  "format": "moduli.studio",
+  "version": 5,
+  "id": "d6fd38a4-3904-432e-a47b-5d5516431d06",
+  "name": "Media Library",
+  "description": "A single place to browse device photos, watch videos and listen to music without importing each file into project assets.",
+  "template": "media-library",
+  "favorite": false,
+  "createdAt": 1797534996349,
+  "updatedAt": 1797535018246,
+  "theme": {
+    "accent": "#8d70c9",
+    "background": "#faf9f6",
+    "surface": "#ffffff",
+    "ink": "#36323c",
+    "muted": "#96909c",
+    "line": "#e8e4ed",
+    "radius": 13,
+    "tokens": {
+      "colors": [],
+      "spacing": [],
+      "shadows": [],
+      "typography": {}
+    }
+  },
+  "settings": {
+    "offline": true,
+    "shortName": "Media Librar",
+    "orientation": "any",
+    "breakpoints": [
+      {
+        "name": "phone",
+        "width": 640
+      },
+      {
+        "name": "tablet",
+        "width": 1000
+      },
+      {
+        "name": "laptop",
+        "width": 1280
+      }
+    ]
+  },
+  "screens": [
+    {
+      "id": "50098ad7-007c-4de4-9890-084b88fde58c",
+      "name": "Library",
+      "route": "/library",
+      "kind": "blank",
+      "transition": "slideLeft",
+      "root": {
+        "id": "925169c1-661d-424f-8e4c-d6142312d28e",
+        "type": "screen",
+        "name": "Screen",
+        "props": {},
+        "layout": {
+          "mode": "vertical",
+          "gap": 16,
+          "padding": 20,
+          "align": "stretch"
+        },
+        "style": {},
+        "animation": {
+          "type": "none",
+          "trigger": "load",
+          "duration": 500,
+          "delay": 0,
+          "easing": "ease-out",
+          "repeat": 1
+        },
+        "actions": [],
+        "children": [
+          {
+            "id": "ff26799e-b4fa-45bf-a800-2d05da969ba3",
+            "type": "text",
+            "name": "Text",
+            "props": {
+              "text": "Your memories, your music."
+            },
+            "layout": {},
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [],
+            "locked": false,
+            "hidden": false
+          },
+          {
+            "id": "dcd489d3-e00e-4d0b-821f-f911d6b2b874",
+            "type": "text",
+            "name": "Text",
+            "props": {
+              "text": "Scan the media your app is allowed to access, search it, switch layouts and open a photo, video or song."
+            },
+            "layout": {},
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [],
+            "locked": false,
+            "hidden": false
+          },
+          {
+            "id": "a10fdc67-8418-4994-9556-e266c8e2f8c5",
+            "type": "mediaLibrary",
+            "name": "Media Library",
+            "props": {
+              "mediaTypes": "all",
+              "title": "Device library",
+              "subtitle": "Photos · Videos · Music",
+              "defaultTab": "all",
+              "layout": "grid",
+              "columns": 3,
+              "gap": 8,
+              "tileRatio": "square",
+              "pageSize": 24,
+              "showCounts": true,
+              "showSearch": true,
+              "showFilters": true,
+              "allowLayoutSwitch": true
+            },
+            "layout": {},
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [],
+            "locked": false,
+            "hidden": false
+          },
+          {
+            "id": "7747feda-85c0-4ae9-9b96-bc5b40b912c6",
+            "type": "button",
+            "name": "Button",
+            "props": {
+              "label": "Open music player →",
+              "variant": "solid",
+              "icon": "arrow",
+              "source": "text",
+              "imageMode": "icon",
+              "iconPos": "left",
+              "iconSize": 16
+            },
+            "layout": {},
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [
+              {
+                "kind": "navigate",
+                "config": {
+                  "screenId": "719a1d96-e618-4f5f-bb16-df4a4534f072"
+                },
+                "enabled": true
+              }
+            ],
+            "children": [],
+            "locked": false,
+            "hidden": false
+          },
+          {
+            "id": "f706abc5-26d4-44b5-b95e-f80607b40a50",
+            "type": "container",
+            "name": "Container",
+            "props": {},
+            "layout": {
+              "mode": "grid",
+              "columns": 3,
+              "gap": 8,
+              "phone": {
+                "columns": 3
+              }
+            },
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [
+              {
+                "id": "7dd9eccb-8e8e-47fb-826a-d3ddde5ebf8a",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Music Player",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "719a1d96-e618-4f5f-bb16-df4a4534f072"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "9c9d330c-4fa1-4e79-8563-2240ead1231b",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Photos",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "49e68afb-89f6-40c2-8aca-00f1c95aa635"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "e31b66be-bf37-44a3-b6b8-f8e4ba52a3f5",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Videos",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "e25df439-16e0-4165-9260-27250007ed4d"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "f9cd1165-f33b-42d3-a3da-b9bfc5b03f9f",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Songs",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "ab07c046-6252-491d-a15d-aae4c6f0b5d9"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "391b43c5-33e9-4a17-a9d7-82c7bd516f3f",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "About",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "fc635ebf-03b7-44d7-9282-1429b0c278e1"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              }
+            ],
+            "locked": false,
+            "hidden": false
+          }
+        ],
+        "locked": false,
+        "hidden": false
+      }
+    },
+    {
+      "id": "719a1d96-e618-4f5f-bb16-df4a4534f072",
+      "name": "Music Player",
+      "route": "/music-player",
+      "kind": "blank",
+      "transition": "slideLeft",
+      "root": {
+        "id": "128a9497-4ad3-4efd-8a92-96db19ef31ee",
+        "type": "screen",
+        "name": "Screen",
+        "props": {},
+        "layout": {
+          "mode": "vertical",
+          "gap": 16,
+          "padding": 20,
+          "align": "stretch"
+        },
+        "style": {},
+        "animation": {
+          "type": "none",
+          "trigger": "load",
+          "duration": 500,
+          "delay": 0,
+          "easing": "ease-out",
+          "repeat": 1
+        },
+        "actions": [],
+        "children": [
+          {
+            "id": "4dc970b2-b702-4703-bdc9-816a34ee9859",
+            "type": "text",
+            "name": "Text",
+            "props": {
+              "text": "Music player"
+            },
+            "layout": {},
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [],
+            "locked": false,
+            "hidden": false
+          },
+          {
+            "id": "1f0604de-e4da-401f-bf8f-da7d5badc9a2",
+            "type": "text",
+            "name": "Text",
+            "props": {
+              "text": "This player can use songs discovered by the Library screen. Tap Use device music to load the discovered songs into its queue, or Add files to choose extra audio/video yourself."
+            },
+            "layout": {},
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [],
+            "locked": false,
+            "hidden": false
+          },
+          {
+            "id": "09071cb3-13d3-4930-a248-9e9b2ba30521",
+            "type": "mediaPlayer",
+            "name": "Media player",
+            "props": {
+              "deviceLibrary": true
+            },
+            "layout": {},
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [],
+            "locked": false,
+            "hidden": false
+          },
+          {
+            "id": "12d3d324-bf46-491f-bdbe-81bba91b1e28",
+            "type": "button",
+            "name": "Button",
+            "props": {
+              "label": "← Back to library",
+              "variant": "solid",
+              "icon": "arrow",
+              "source": "text",
+              "imageMode": "icon",
+              "iconPos": "left",
+              "iconSize": 16
+            },
+            "layout": {},
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [
+              {
+                "kind": "navigate",
+                "config": {
+                  "screenId": "50098ad7-007c-4de4-9890-084b88fde58c"
+                },
+                "enabled": true
+              }
+            ],
+            "children": [],
+            "locked": false,
+            "hidden": false
+          },
+          {
+            "id": "776b4ba6-78c8-4ca5-88cf-d88a5596f3d5",
+            "type": "container",
+            "name": "Container",
+            "props": {},
+            "layout": {
+              "mode": "grid",
+              "columns": 3,
+              "gap": 8,
+              "phone": {
+                "columns": 3
+              }
+            },
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [
+              {
+                "id": "29dad2d7-fc15-4da8-9c03-2137961ad939",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Library",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "50098ad7-007c-4de4-9890-084b88fde58c"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "40bac50c-7822-4f8e-b96c-03a5b1f4c765",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Photos",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "49e68afb-89f6-40c2-8aca-00f1c95aa635"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "f63b33e0-66b9-47a0-afcf-ff4b30730528",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Videos",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "e25df439-16e0-4165-9260-27250007ed4d"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "5f507ec3-4a47-48a9-a35f-1ee7afc151db",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Songs",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "ab07c046-6252-491d-a15d-aae4c6f0b5d9"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "0d38ffd4-0ccd-4edd-abb7-68e248211664",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "About",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "fc635ebf-03b7-44d7-9282-1429b0c278e1"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              }
+            ],
+            "locked": false,
+            "hidden": false
+          }
+        ],
+        "locked": false,
+        "hidden": false
+      }
+    },
+    {
+      "id": "49e68afb-89f6-40c2-8aca-00f1c95aa635",
+      "name": "Photos",
+      "route": "/photos",
+      "kind": "blank",
+      "transition": "slideLeft",
+      "root": {
+        "id": "11bc9273-1b9a-4d42-8349-76e0d5b65e17",
+        "type": "screen",
+        "name": "Screen",
+        "props": {},
+        "layout": {
+          "mode": "vertical",
+          "gap": 16,
+          "padding": 20,
+          "align": "stretch"
+        },
+        "style": {},
+        "animation": {
+          "type": "none",
+          "trigger": "load",
+          "duration": 500,
+          "delay": 0,
+          "easing": "ease-out",
+          "repeat": 1
+        },
+        "actions": [],
+        "children": [
+          {
+            "id": "fe7ca0d8-1e3f-4de3-a0ce-790ff08fcb00",
+            "type": "text",
+            "name": "Text",
+            "props": {
+              "text": "Photos"
+            },
+            "layout": {},
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [],
+            "locked": false,
+            "hidden": false
+          },
+          {
+            "id": "6786d013-78aa-4445-a636-f6fee5a4d64c",
+            "type": "mediaLibrary",
+            "name": "Media Library",
+            "props": {
+              "mediaTypes": "all",
+              "title": "Photos",
+              "subtitle": "Your pictures",
+              "defaultTab": "photos",
+              "layout": "grid",
+              "columns": 3,
+              "gap": 8,
+              "tileRatio": "square",
+              "pageSize": 24,
+              "showCounts": false,
+              "showSearch": true,
+              "showFilters": false,
+              "allowLayoutSwitch": true
+            },
+            "layout": {},
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [],
+            "locked": false,
+            "hidden": false
+          },
+          {
+            "id": "2804479f-4f6a-4eab-85be-5882e1110736",
+            "type": "container",
+            "name": "Container",
+            "props": {},
+            "layout": {
+              "mode": "grid",
+              "columns": 3,
+              "gap": 8,
+              "phone": {
+                "columns": 3
+              }
+            },
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [
+              {
+                "id": "f102b8fc-b435-49bb-8e2b-b0c039b07414",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Library",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "50098ad7-007c-4de4-9890-084b88fde58c"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "4a6a6be8-ad2f-4ee3-ac6d-84bb45c49514",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Music Player",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "719a1d96-e618-4f5f-bb16-df4a4534f072"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "57f08d3c-1915-4055-b275-d689a753a141",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Videos",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "e25df439-16e0-4165-9260-27250007ed4d"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "08a75d4a-7ac8-43fc-9f61-d11814ed7a05",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Songs",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "ab07c046-6252-491d-a15d-aae4c6f0b5d9"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "80bc384c-67ee-4c13-9fe1-a63741a64563",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "About",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "fc635ebf-03b7-44d7-9282-1429b0c278e1"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              }
+            ],
+            "locked": false,
+            "hidden": false
+          }
+        ],
+        "locked": false,
+        "hidden": false
+      }
+    },
+    {
+      "id": "e25df439-16e0-4165-9260-27250007ed4d",
+      "name": "Videos",
+      "route": "/videos",
+      "kind": "blank",
+      "transition": "slideLeft",
+      "root": {
+        "id": "d0151de4-f18f-400a-9fa0-8de1d115f947",
+        "type": "screen",
+        "name": "Screen",
+        "props": {},
+        "layout": {
+          "mode": "vertical",
+          "gap": 16,
+          "padding": 20,
+          "align": "stretch"
+        },
+        "style": {},
+        "animation": {
+          "type": "none",
+          "trigger": "load",
+          "duration": 500,
+          "delay": 0,
+          "easing": "ease-out",
+          "repeat": 1
+        },
+        "actions": [],
+        "children": [
+          {
+            "id": "a01ef497-4c24-440f-bb8a-5857179baa3a",
+            "type": "text",
+            "name": "Text",
+            "props": {
+              "text": "Videos"
+            },
+            "layout": {},
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [],
+            "locked": false,
+            "hidden": false
+          },
+          {
+            "id": "5e19d39d-ca4f-464d-825d-6ea9eb372e74",
+            "type": "mediaLibrary",
+            "name": "Media Library",
+            "props": {
+              "mediaTypes": "all",
+              "title": "Videos",
+              "subtitle": "Your clips",
+              "defaultTab": "videos",
+              "layout": "grid",
+              "columns": 2,
+              "gap": 8,
+              "tileRatio": "landscape",
+              "pageSize": 24,
+              "showCounts": false,
+              "showSearch": true,
+              "showFilters": false,
+              "allowLayoutSwitch": true
+            },
+            "layout": {},
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [],
+            "locked": false,
+            "hidden": false
+          },
+          {
+            "id": "d8f78aea-33e8-4957-ac2e-c98eed31e673",
+            "type": "container",
+            "name": "Container",
+            "props": {},
+            "layout": {
+              "mode": "grid",
+              "columns": 3,
+              "gap": 8,
+              "phone": {
+                "columns": 3
+              }
+            },
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [
+              {
+                "id": "9e77df78-11d2-48e2-972b-ea239240880f",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Library",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "50098ad7-007c-4de4-9890-084b88fde58c"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "263227c3-1fd8-4024-b380-93bd3abf6ad7",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Music Player",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "719a1d96-e618-4f5f-bb16-df4a4534f072"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "c0aac68e-78a4-4301-bbf2-3fed15d832d7",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Photos",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "49e68afb-89f6-40c2-8aca-00f1c95aa635"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "57c1d114-11f9-48c2-ab97-12c90c34fb02",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Songs",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "ab07c046-6252-491d-a15d-aae4c6f0b5d9"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "01556897-6342-4b41-a36c-da587e34771c",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "About",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "fc635ebf-03b7-44d7-9282-1429b0c278e1"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              }
+            ],
+            "locked": false,
+            "hidden": false
+          }
+        ],
+        "locked": false,
+        "hidden": false
+      }
+    },
+    {
+      "id": "ab07c046-6252-491d-a15d-aae4c6f0b5d9",
+      "name": "Songs",
+      "route": "/songs",
+      "kind": "blank",
+      "transition": "slideLeft",
+      "root": {
+        "id": "1cf32593-bf1d-4f5e-a332-d94fceac86d3",
+        "type": "screen",
+        "name": "Screen",
+        "props": {},
+        "layout": {
+          "mode": "vertical",
+          "gap": 16,
+          "padding": 20,
+          "align": "stretch"
+        },
+        "style": {},
+        "animation": {
+          "type": "none",
+          "trigger": "load",
+          "duration": 500,
+          "delay": 0,
+          "easing": "ease-out",
+          "repeat": 1
+        },
+        "actions": [],
+        "children": [
+          {
+            "id": "b95dd965-f15e-4555-9219-cc2fac3bcb4b",
+            "type": "text",
+            "name": "Text",
+            "props": {
+              "text": "Songs"
+            },
+            "layout": {},
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [],
+            "locked": false,
+            "hidden": false
+          },
+          {
+            "id": "c7357c4b-eea5-4741-916a-1b0e85754e2f",
+            "type": "mediaLibrary",
+            "name": "Media Library",
+            "props": {
+              "mediaTypes": "all",
+              "title": "Songs",
+              "subtitle": "Your music",
+              "defaultTab": "music",
+              "layout": "list",
+              "columns": 3,
+              "gap": 8,
+              "tileRatio": "square",
+              "pageSize": 24,
+              "showCounts": false,
+              "showSearch": true,
+              "showFilters": false,
+              "allowLayoutSwitch": true
+            },
+            "layout": {},
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [],
+            "locked": false,
+            "hidden": false
+          },
+          {
+            "id": "d868e217-be63-4f49-a027-171af42a46b4",
+            "type": "container",
+            "name": "Container",
+            "props": {},
+            "layout": {
+              "mode": "grid",
+              "columns": 3,
+              "gap": 8,
+              "phone": {
+                "columns": 3
+              }
+            },
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [
+              {
+                "id": "d3c1e393-5424-4633-8a50-7b73a3ce15e8",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Library",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "50098ad7-007c-4de4-9890-084b88fde58c"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "80587a89-0de7-4a89-acaf-2fa80c3a4642",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Music Player",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "719a1d96-e618-4f5f-bb16-df4a4534f072"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "d43b719c-5953-40b4-829b-c0c33704f5aa",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Photos",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "49e68afb-89f6-40c2-8aca-00f1c95aa635"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "361fe0d0-6adb-445a-9b62-81fd8e10360e",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Videos",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "e25df439-16e0-4165-9260-27250007ed4d"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "3dcacd0d-fd7e-48c8-bfa0-6839ca2d9c23",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "About",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "fc635ebf-03b7-44d7-9282-1429b0c278e1"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              }
+            ],
+            "locked": false,
+            "hidden": false
+          }
+        ],
+        "locked": false,
+        "hidden": false
+      }
+    },
+    {
+      "id": "fc635ebf-03b7-44d7-9282-1429b0c278e1",
+      "name": "About",
+      "route": "/about",
+      "kind": "blank",
+      "transition": "slideLeft",
+      "root": {
+        "id": "e3db1c94-da0f-425a-955d-6e0bd45730e9",
+        "type": "screen",
+        "name": "Screen",
+        "props": {},
+        "layout": {
+          "mode": "vertical",
+          "gap": 16,
+          "padding": 20,
+          "align": "stretch"
+        },
+        "style": {},
+        "animation": {
+          "type": "none",
+          "trigger": "load",
+          "duration": 500,
+          "delay": 0,
+          "easing": "ease-out",
+          "repeat": 1
+        },
+        "actions": [],
+        "children": [
+          {
+            "id": "65dc527d-81ea-4485-b615-99b2c565c44e",
+            "type": "text",
+            "name": "Text",
+            "props": {
+              "text": "Privacy and help"
+            },
+            "layout": {},
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [],
+            "locked": false,
+            "hidden": false
+          },
+          {
+            "id": "4dd16096-f436-4bf6-9275-725dcc5fcdd9",
+            "type": "text",
+            "name": "Text",
+            "props": {
+              "text": "Media stays on your device. Nothing is uploaded."
+            },
+            "layout": {},
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [],
+            "locked": false,
+            "hidden": false
+          },
+          {
+            "id": "1acc96e5-2f22-4545-9040-9a4a657e14a2",
+            "type": "text",
+            "name": "Text",
+            "props": {
+              "text": "In the browser, tap Choose media to pick files. Full device scanning needs an APK compiled from the developer source."
+            },
+            "layout": {},
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [],
+            "locked": false,
+            "hidden": false
+          },
+          {
+            "id": "0cb7580d-57b9-4650-ac76-14ed5386da2e",
+            "type": "container",
+            "name": "Container",
+            "props": {},
+            "layout": {
+              "mode": "grid",
+              "columns": 3,
+              "gap": 8,
+              "phone": {
+                "columns": 3
+              }
+            },
+            "style": {},
+            "animation": {
+              "type": "none",
+              "trigger": "load",
+              "duration": 500,
+              "delay": 0,
+              "easing": "ease-out",
+              "repeat": 1
+            },
+            "actions": [],
+            "children": [
+              {
+                "id": "d64359cb-caea-444a-a974-8e23467a4fec",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Library",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "50098ad7-007c-4de4-9890-084b88fde58c"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "f7891ee0-e351-4288-993c-831a21da78f0",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Music Player",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "719a1d96-e618-4f5f-bb16-df4a4534f072"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "73d5c826-8553-4d3a-896a-9bff564e6b17",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Photos",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "49e68afb-89f6-40c2-8aca-00f1c95aa635"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "740fc031-b1c9-425a-9185-5751b72955c2",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Videos",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "e25df439-16e0-4165-9260-27250007ed4d"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              },
+              {
+                "id": "20f24cf6-5b86-4caf-8287-2b3743001973",
+                "type": "button",
+                "name": "Button",
+                "props": {
+                  "label": "Songs",
+                  "variant": "soft",
+                  "icon": "arrow",
+                  "source": "text",
+                  "imageMode": "icon",
+                  "iconPos": "left",
+                  "iconSize": 16
+                },
+                "layout": {},
+                "style": {},
+                "animation": {
+                  "type": "none",
+                  "trigger": "load",
+                  "duration": 500,
+                  "delay": 0,
+                  "easing": "ease-out",
+                  "repeat": 1
+                },
+                "actions": [
+                  {
+                    "kind": "navigate",
+                    "config": {
+                      "screenId": "ab07c046-6252-491d-a15d-aae4c6f0b5d9"
+                    },
+                    "enabled": true
+                  }
+                ],
+                "children": [],
+                "locked": false,
+                "hidden": false
+              }
+            ],
+            "locked": false,
+            "hidden": false
+          }
+        ],
+        "locked": false,
+        "hidden": false
+      }
+    }
+  ],
+  "collections": [],
+  "state": {},
+  "homeScreenId": "50098ad7-007c-4de4-9890-084b88fde58c",
+  "splash": {
+    "enabled": false,
+    "userDisabled": true,
+    "v2": true
+  },
+  "demoReset": {
+    "collections": [],
+    "variables": [],
+    "state": {},
+    "splash": {
+      "enabled": false,
+      "userDisabled": true,
+      "v2": true
+    }
+  },
+  "variables": [],
+  "zaps": [],
+  "android": {
+    "appName": "Media Library",
+    "publisher": "MODULI Demo Studio",
+    "packageId": "com.moduli.demo.medialibrary",
+    "versionName": "1.0.0",
+    "versionCode": 1,
+    "orientation": "portrait",
+    "description": "A single place to browse device photos, watch videos and listen to music without importing each file into project assets.",
+    "startScreen": "50098ad7-007c-4de4-9890-084b88fde58c",
+    "splashBackground": "#faf9f6",
+    "accent": "#8d70c9",
+    "permissions": {
+      "CAMERA": false,
+      "RECORD_AUDIO": false,
+      "ACCESS_COARSE_LOCATION": false,
+      "ACCESS_FINE_LOCATION": false,
+      "POST_NOTIFICATIONS": false,
+      "VIBRATE": false
+    }
+  },
+  "onboardingScreenId": "50098ad7-007c-4de4-9890-084b88fde58c",
+  "connections": [],
+  "requests": [],
+  "automations": [],
+  "styles": [],
+  "modules": [],
+  "formTemplates": [],
+  "dataLog": [],
+  "persistent": {},
+  "assets": [],
+  "assetData": {}
+}

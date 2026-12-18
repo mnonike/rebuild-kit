@@ -1,0 +1,69 @@
+name: Build MODULI Native Shell and Ready HTML
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+permissions:
+  contents: read
+
+jobs:
+  build-native-shell:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v4
+        with:
+          packages: 'platform-tools'
+      - name: Install Android SDK 36
+        run: sdkmanager "platforms;android-36" "build-tools;36.0.0"
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+      - name: Build updated Android native shell
+        run: ./gradlew :app:assembleDebug --no-daemon
+      - name: Locate updated MODULI HTML
+        id: html
+        shell: bash
+        run: |
+          if [ -f "MODULI-permissions-fixed.html" ]; then
+            echo "path=MODULI-permissions-fixed.html" >> "$GITHUB_OUTPUT"
+          elif [ -f "MODULI-fixed (1).html" ]; then
+            echo "path=MODULI-fixed (1).html" >> "$GITHUB_OUTPUT"
+          else
+            echo "path=" >> "$GITHUB_OUTPUT"
+            echo "No fixed MODULI HTML file is at the repository root; only the shell APK will be uploaded."
+          fi
+      - name: Embed shell into fixed MODULI HTML
+        if: steps.html.outputs.path != ''
+        run: >-
+          python tools/embed_native_shell.py
+          --apk app/build/outputs/apk/debug/app-debug.apk
+          --html "${{ steps.html.outputs.path }}"
+          --output dist/MODULI-permissions-shell-ready.html
+      - name: Upload updated native shell APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: moduli-updated-native-shell-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 14
+      - name: Upload MODULI HTML with rebuilt shell
+        if: steps.html.outputs.path != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: moduli-permissions-shell-ready-html
+          path: dist/MODULI-permissions-shell-ready.html
+          if-no-files-found: error
+          retention-days: 14

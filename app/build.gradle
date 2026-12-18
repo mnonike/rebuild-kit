@@ -1,0 +1,45 @@
+plugins { id 'com.android.application' }
+
+def keyFile = System.getenv('MODULI_KEYSTORE_PATH')
+android {
+    namespace 'com.moduli.runtime'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.moduli.runtime.shell'
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName '1.0.0'
+    }
+    signingConfigs {
+        release {
+            if (keyFile) {
+                storeFile file(keyFile)
+                storePassword System.getenv('MODULI_STORE_PASSWORD')
+                keyAlias System.getenv('MODULI_KEY_ALIAS')
+                keyPassword System.getenv('MODULI_KEY_PASSWORD')
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (keyFile) signingConfig signingConfigs.release
+        }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    buildFeatures { buildConfig true }
+}
+
+dependencies {
+    implementation 'androidx.webkit:webkit:1.18.0'
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'androidx.activity:activity:1.9.3'
+    implementation 'androidx.core:core-splashscreen:1.0.1'
+    implementation 'androidx.biometric:biometric:1.1.0'
+}
+
+configurations.configureEach {
+    exclude group: 'org.jetbrains.kotlin', module: 'kotlin-stdlib-jdk7'
+    exclude group: 'org.jetbrains.kotlin', module: 'kotlin-stdlib-jdk8'
+}
