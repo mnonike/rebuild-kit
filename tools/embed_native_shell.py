@@ -30,11 +30,11 @@ def main() -> None:
             for required in ("AndroidManifest.xml", "classes.dex", "resources.arsc"):
                 if required not in names:
                     fail(f"Compiled shell APK is missing {required}.")
-            dex = apk.read("classes.dex")
+            dex_blobs = [apk.read(name) for name in sorted(names) if re.fullmatch(r"classes(?:[0-9]+)?\.dex", name)]
             manifest = apk.read("AndroidManifest.xml")
     except zipfile.BadZipFile:
         fail("The Gradle output is not a valid APK/ZIP archive.")
-    missing = [marker.decode("ascii") for marker in REQUIRED_DEX_MARKERS if marker not in dex]
+    missing = [marker.decode("ascii") for marker in REQUIRED_DEX_MARKERS if not any(marker in dex for dex in dex_blobs)]
     if missing:
         fail("Compiled DEX does not contain the expected permission bridge markers: " + ", ".join(missing))
     if b"com.moduli.runtime.MainActivity" not in manifest:
